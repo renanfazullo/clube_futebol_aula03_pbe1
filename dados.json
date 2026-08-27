@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nome": "Palmeiras",
+        "vitorias": 10,
+        "empates": 5,
+        "derrotas": 3
+    },
+    {
+        "id": 2,
+        "nome": "Flamengo",
+        "vitorias": 9,
+        "empates": 6,
+        "derrotas": 3
+    },
+    {
+        "id": 3,
+        "nome": "Corinthians",
+        "vitorias": 7,
+        "empates": 5,
+        "derrotas": 6
+    }
+]
